@@ -4,7 +4,7 @@
 
 *By: Chloe Osborne and Emily Mallory*
 
-**Submitted 3/_/2025** 
+**Submitted 3/05/2025** 
 
 # Introduction/Summary 
 
@@ -21,23 +21,21 @@
 
 • SparkFun Inventor’s kit
 
- RedBoard
+* RedBoard
 
- Photoresistor 
+* Photoresistor 
 
- An LED
+* An LED
 
- A 10 kΩ potentiometers
+* A 10 kΩ potentiometers
 
- A momentary button
+* A momentary button
 
- Resistors: 10 kΩ
+* Resistors: 10 kΩ
 
-> Picture 1;
+> Picture 1; O-scope
 
-> Picture 2; 
-
-> Picture 3; 
+> Picture 2; Spark's Kit
 
 
 # Test Procedures
@@ -46,16 +44,7 @@
 
 ## Part 1- 
 
-### Step 1:
-
-### Step 2: 
-
-### Step 3: 
-
-### Step 4: 
-What does this program do?
-What are the major sections of the computer program and what does each section do?
-
+### Step 1: 
 
 
 ## Part 2-
@@ -63,7 +52,16 @@ What are the major sections of the computer program and what does each section d
 ### Step 1: 
 
 
+## Part 3-
+
+### Step 1: 
+
+
+## Part 4-
+
+### Step 1: 
  
+
 # Results 
 
 ### 1. The results obtained for step 1 of this lab are shown in the table below. 
@@ -86,7 +84,6 @@ What are the major sections of the computer program and what does each section d
 > Table 3;  
 
 ### 4. The results obtained for step 4 of this lab are shown below. 
-
 
 
 > Code for Step 4
