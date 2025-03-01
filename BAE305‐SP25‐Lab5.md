@@ -21,17 +21,17 @@
 
 • SparkFun Inventor’s kit
 
-          - RedBoard
+ RedBoard
 
-          - Photoresistor 
+ Photoresistor 
 
-          - An LED
+ An LED
 
-          - A 10 kΩ potentiometers
+ A 10 kΩ potentiometers
 
-          - A momentary button
+ A momentary button
 
-          - Resistors: 10 kΩ
+ Resistors: 10 kΩ
 
 > Picture 1;
 
