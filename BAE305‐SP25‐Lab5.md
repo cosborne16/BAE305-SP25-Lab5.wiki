@@ -6,8 +6,7 @@
 
 **Submitted 3/05/2025** 
 
-# Introduction/Summary 
-Emily
+# Introduction/Summary- Emily
 
 
 
@@ -33,7 +32,11 @@ Emily
 
 * Resistors: 10 kΩ
 
+![image](https://github.com/user-attachments/assets/1f74893d-5fb0-4032-b2cf-b4cddf075ef2)
+
 > Picture 1; O-scope
+
+![image](https://github.com/user-attachments/assets/63e056bf-2ae1-460f-bbff-4db061ddb43e)
 
 > Picture 2; Spark's Kit
 
@@ -42,23 +45,51 @@ Emily
 
 ## Part 1- Blinking an LED 
 
-### Step 1: 
+### Step 1: Assemble your RedBoard and breadboard onto the sparkfun base. Connect the RedBoard to the computer and start the Arduino IDE on the computer. Select the board Arduino UNO (Tools>Board>Arduino Uno) and the correct COM port (Tools>Port>COM?). Open the blink program (File>Examples>Basics>Blink) and download it to the Arduino. 
 
+What does this program do? What are the major sections of the computer program and what does each section do? 
+
+![image](https://github.com/user-attachments/assets/3cdd32b1-5131-4868-86ba-c1223a8d841a)
+
+> Picture 3; Circuit 1 built with blinking LED
 
 ## Part 2-Controlling an LED with a potentiometer
 
-### Step 1: 
+### Step 1: Open the sample program Analog Read Serial (Examples>Basics>AnalogReadSerial) and run it on the Arduino.  Do not take apart your previous circuit and connect your potentiometer to power (5V and Ground) with the variable resistance pin connected to A0. This connection is described in the program, the example page at https://docs.arduino.cc/built-in-examples/basics/AnalogReadSerial/, http://arduino.cc/en/Tutorial/AnalogReadSerialor in the SparkFun Inventor’s kit book. Demonstrate this program operating properly using the serial monitor (Tools>Serial Monitor). Verify that the Baud Rate on the serial monitor is 9600bps. Include the code to control the LED and set the blinking time to the value read from the potentiometer. 
+
+![image](https://github.com/user-attachments/assets/203c130a-7b11-411b-97f2-227a140a4c0f)
+
+> Picture 4; Circuit 2 built with potentiometer with LED
 
 
 ## Part 3-Controlling an LED with a photoresistor
 
-### Step 1: 
+### Step 1: Use the program from part 2 and replace the potentiometer with a photoresistor in series with a 10 kΩ resistor. Connect the 5V pin to the photoresistor, ground to the resistor, and A0 to the node between them. The analog input should be connected to the node between the photodetector and the resistor. Try different objects to block the light on the photoresistor. What are the minimum and maximum analog values you can detect with this circuit? Use an if else statement as shown in the SparkFun Inventor’s kit book to turn on the LED only when the brightness sensed by the photoresistor is low. As a night light would work. 
+Syntaxis:  
 
+if(logic statement){ 
+
+//run if true 
+
+} 
+
+else{ 
+
+//run if false 
+
+} 
+
+![image](https://github.com/user-attachments/assets/e42869e1-5d24-4b98-bf2e-5498f2df5ae6)
+
+> Picture 4; Circuit 3 built with photo resistor to control LED
 
 ## Part 4-LED dimmer using PWM
 
-### Step 1: 
+### Step 1: Use the circuit from Part 2 with the potentiometer. Change the LED pin to one that is PWM capable. Read the voltage from the potentiometer and map the voltage value,from 0 to 1023, to a value from 0 to 255 using the function map(value, fromLow, fromHigh, toLow, toHigh). Write the mapped value to the LED pin using the function analogWrite(pin, mappedvalue). 
  
+![image](https://github.com/user-attachments/assets/3d73901b-c435-4b53-9a4b-dbb1d7f0716c)
+
+> Picture 5; Circuit 2 built with blinking attaching to O-scope
 
 # Results- Emily
 
@@ -87,6 +118,9 @@ Emily
 > Code for Step 4
 > Table 4; 
 
+![image](https://github.com/user-attachments/assets/c89fa5d6-fe9c-4bd3-b342-b1217c324d51)
+
+> Picture 6; Oscilloscope showing digital signal of light off and on
 
 ### Overall  
 The results of all five tables above show that 
