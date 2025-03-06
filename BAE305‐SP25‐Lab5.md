@@ -59,6 +59,11 @@ What does this program do? What are the major sections of the computer program a
 
 > Picture 3; Circuit 1 built with blinking LED
 
+![image](https://github.com/user-attachments/assets/7f7a547d-5627-4e3b-ba2e-26d6ed277bf9)
+
+
+> Schematic 1
+
 ## Part 2-Controlling an LED with a potentiometer
 
 ### Step 1: Open the sample program Analog Read Serial (Examples>Basics>AnalogReadSerial) and run it on the Arduino.  Do not take apart your previous circuit and connect your potentiometer to power (5V and Ground) with the variable resistance pin connected to A0. This connection is described in the program, the example page at https://docs.arduino.cc/built-in-examples/basics/AnalogReadSerial/, http://arduino.cc/en/Tutorial/AnalogReadSerialor in the SparkFun Inventor’s kit book. Demonstrate this program operating properly using the serial monitor (Tools>Serial Monitor). Verify that the Baud Rate on the serial monitor is 9600bps. Include the code to control the LED and set the blinking time to the value read from the potentiometer. 
@@ -66,6 +71,12 @@ What does this program do? What are the major sections of the computer program a
 ![image](https://github.com/user-attachments/assets/203c130a-7b11-411b-97f2-227a140a4c0f)
 
 > Picture 4; Circuit 2 built with potentiometer with LED
+
+
+![image](https://github.com/user-attachments/assets/97f4517a-a881-4126-9418-6df643b8c2e7)
+
+> Schematic 2
+
 
 
 ## Part 3-Controlling an LED with a photoresistor
@@ -88,6 +99,11 @@ else{
 ![image](https://github.com/user-attachments/assets/e42869e1-5d24-4b98-bf2e-5498f2df5ae6)
 
 > Picture 4; Circuit 3 built with photo resistor to control LED
+
+![image](https://github.com/user-attachments/assets/6506feba-463e-4745-8df2-3db978075ad6)
+
+
+> Schematic 3
 
 ## Part 4-LED dimmer using PWM
 
