@@ -99,7 +99,7 @@ else{
 
 # Results- Emily
 
-### 1. The results obtained for step 1 of this lab are shown in the table below. 
+### 1. The results obtained for step 1 of this lab are shown in the code below. 
 
 
 > 
@@ -140,14 +140,13 @@ void loop() {
 
 ```
 
-> Table 1; 
+> Code 1: Code above is used to flash an LED which has been wired to our RedBoard with a delay already provided from an example code. 
 
 
-### 2. The results obtained for step 2 of this lab are shown in the table below. 
+### 2. The results obtained for step 2 of this lab are shown in the code below. 
 
 
 > 
-```cpp
 /*
   AnalogReadSerial
 
@@ -160,33 +159,33 @@ void loop() {
   https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogReadSerial
 */
 
+
+
+
 // the setup routine runs once when you press reset:
 void setup() {
-  // initialize digital pin LED_BUILTIN as an output.
+   // initialize digital pin LED_BUILTIN as an output.
   pinMode(LED_BUILTIN, OUTPUT);
   // initialize serial communication at 9600 bits per second:
   Serial.begin(9600);
 }
 
 // the loop routine runs over and over again forever:
-void loop() {
-                        
+void loop() 
+ {
+  
   // read the input on analog pin 0:
   int sensorValue = analogRead(A0);
   // print out the value you read:
-  
-  int mappedvalue = map(sensorValue, 0, 1023, 0, 255);
-  
-  map(sensorValue, 0, 1023, 0, 255);
-  analogWrite(11, mappedvalue);
-  
   Serial.println(sensorValue);
   delay(1);  // delay in between reads for stability
+  delay(sensorValue);
+
 }
 
 ```
 
-> Table 2;  
+> Code 2: 
 
 
 ### 3. The results obtained for step 3 of this lab are shown in the table below. 
