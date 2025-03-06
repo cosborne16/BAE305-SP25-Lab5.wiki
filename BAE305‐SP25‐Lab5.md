@@ -10,8 +10,6 @@
 
 In this lab, we will explore the basics of microcontrollers using the Arduino coding platform, specifically the RedBoard from the SparkFun inventor’s kit and the Arduino IDE software. The goal of this lab is to understand how microcontrollers work by interacting with components like LEDs and sensors. We start by making an LED blink, then progress to controlling the LED brightness using different inputs such as a potentiometer and a photoresistor. We also gain experience with key concepts like Pulse Width Modulation (PWM), analog-to-digital signal conversion, and how to read sensor data. By the end of the lab, we should have a deeper understanding of microcontroller programming and how to build simple electronic circuits.
 
-
-
 # Materials/Testing Equipment 
 
 • A 330Ω resistor
