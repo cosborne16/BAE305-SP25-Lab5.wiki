@@ -314,7 +314,19 @@ void loop() {
 > Picture 6; Oscilloscope showing digital signal of light off and on
 
 ### Discussion of Results
-The results of all five tables above show that 
+
+
+Part 1: LED Blinking (Digital Output)
+In this part of the lab, we successfully uploaded and ran the Blink program, verifying proper Arduino operation. We learned that decreasing the delay in the Blink program demonstrated longer light times, making the LED appear continuously on at high speeds.
+
+Part 2: Analog Input with Potentiometer
+In this part of the lab, we used a potentiometer to control LED blinking by reading analog values and converting them into time delays in code. The serial monitor displayed real-time sensor data, demonstrating how analog signals vary smoothly in comparison to digital signals.
+
+Part 3: Photoresistor for Light Sensing
+In this part of the lab, we replaced the potentiometer with a photoresistor, allowing light levels to control LED behavior. We also implemented a true/false statement to turn the LED on in darkness (when the photoresistor read low values) and off in brightness (when the photoresistor read high values), simulating a nightlight.
+
+Part 4: PWM for LED Dimming
+In this part of the lab, we used a PWM (Pulse Width Modulation) to control LED brightness based on the potentiometer’s position. We also mapped analog values (0-1023) to PWM output levels (0-255) using the map() function. This allowed us to observe varying duty cycles on an oscilloscope, confirming how PWM replicates analog voltage levels.
 
 # Discussion
 
