@@ -47,13 +47,11 @@ In this lab, we will explore the basics of microcontrollers using the Arduino co
 
 ## Part 1- Blinking an LED 
 
-### Step 1: Open this website that allows you to download and/or access the software Arduino IDE, https://www.arduino.cc/en/software , connecting your computer to Arduino IDE, selecting Arduino UNO by selecting (Tools>Board>Arduino Uno) and the correct COM port (Tools>Port>COM?)
+### Step 1: Open this website that allows you to download and/or access the software Arduino IDE, https://www.arduino.cc/en/software , connecting your computer to Arduino IDE, selecting Arduino UNO by selecting Tools -> Board -> Arduino Uno and the correct COM port Tools -> Port -> COM.
 
 ### Step 2: Use the circuit given from this website (https://docs.arduino.cc/built-in-examples/basics/Blink/) which gives you the code, schematic, and steps to follow. You can access the file to the program to download it to the Arduino by selecting File-> Examples -> Basics -> Blink. 
 
-This program focuses on the LED . The major sections are setting the LED as the output, then creating a loop 
-
-What does this program do? What are the major sections of the computer program and what does each section do? 
+### Step 3: This program is made to have the LED as the output, creating a loop that has the LED on HIGH, which is at top of the voltage, then having a 1 second delay and then having LED go LOW, which is off, then again, another 1 second delay. This loop will continue until it is stopped, and this creates the blinking LED. 
 
 ![image](https://github.com/user-attachments/assets/3cdd32b1-5131-4868-86ba-c1223a8d841a)
 
@@ -66,7 +64,13 @@ What does this program do? What are the major sections of the computer program a
 
 ## Part 2-Controlling an LED with a potentiometer
 
-### Step 1: Open the sample program Analog Read Serial (Examples>Basics>AnalogReadSerial) and run it on the Arduino.  Do not take apart your previous circuit and connect your potentiometer to power (5V and Ground) with the variable resistance pin connected to A0. This connection is described in the program, the example page at https://docs.arduino.cc/built-in-examples/basics/AnalogReadSerial/, http://arduino.cc/en/Tutorial/AnalogReadSerialor in the SparkFun Inventor’s kit book. Demonstrate this program operating properly using the serial monitor (Tools>Serial Monitor). Verify that the Baud Rate on the serial monitor is 9600bps. Include the code to control the LED and set the blinking time to the value read from the potentiometer. 
+### Step 1: There is a new link- https://docs.arduino.cc/built-in-examples/basics/AnalogReadSerial/ to follow an additional part to the LED- potentiometer. Keep the same circuit from above, just adding in potentiometer connecting it to 5V, ground, and A0 pin. 
+
+### Step 2: Using Arduino IDE, you will run this code and then use the Serial Monitor feature by selecting Tools -> Serial Monitor. Make sure your Baud Rate is 9600 bps. This allows you to see the exact numbers the potentiometer is reading, and you will use this number to put in the “set blinking time part” which is: 
+
+Serial.println(sensorValue); 
+
+Note: This number must be between 0-1023 because this is the highest range for Arduino boards at 5V. 
 
 ![image](https://github.com/user-attachments/assets/203c130a-7b11-411b-97f2-227a140a4c0f)
 
@@ -81,8 +85,11 @@ What does this program do? What are the major sections of the computer program a
 
 ## Part 3-Controlling an LED with a photoresistor
 
-### Step 1: Use the program from part 2 and replace the potentiometer with a photoresistor in series with a 10 kΩ resistor. Connect the 5V pin to the photoresistor, ground to the resistor, and A0 to the node between them. The analog input should be connected to the node between the photodetector and the resistor. Try different objects to block the light on the photoresistor. What are the minimum and maximum analog values you can detect with this circuit? Use an if else statement as shown in the SparkFun Inventor’s kit book to turn on the LED only when the brightness sensed by the photoresistor is low. As a night light would work. 
-Syntaxis:  
+### Step 1: Using the circuit from part 2, replace the potentiometer with the photoresistor provided. Put a 10 kΩ Ohm resistor in series with this photoresistor connecting 5V to photoresistor, ground to resistor, and A0 to the node between them.  
+
+### Step 2: To show how the photoresistor reads, use different objects to block it and record the minimum and maximum measurements found.
+
+### Step 3: Use an if else statement to turn on the LED only when it is at the minimum level you used above. This way it will turn on only when the light is blocked (this showing the lowest value you gathered from step 2), just as a nightlight. You will do this by using Syntaxis: 
 
 if(logic statement){ 
 
@@ -96,6 +103,7 @@ else{
 
 } 
 
+
 ![image](https://github.com/user-attachments/assets/e42869e1-5d24-4b98-bf2e-5498f2df5ae6)
 
 > Picture 4; Circuit 3 built with photo resistor to control LED
@@ -105,9 +113,15 @@ else{
 
 > Schematic 3: Photoresistor connected in series with a 10 kohm resistor. The photoresistor is connected to 5V and 10 kohm resistor is connected to ground.
 
-## Part 4-LED dimmer using PWM
+## Part 4- LED dimmer using PWM
 
-### Step 1: Use the circuit from Part 2 with the potentiometer. Change the LED pin to one that is PWM capable. Read the voltage from the potentiometer and map the voltage value,from 0 to 1023, to a value from 0 to 255 using the function map(value, fromLow, fromHigh, toLow, toHigh). Write the mapped value to the LED pin using the function analogWrite(pin, mappedvalue). 
+### Step 1: Using the circuit created in part 2 with the potentiometer, except adding an LED that is PWN compatible. Just as you did in Step 2, continuously read the voltage reading but this time only from 0-255 and connecting it to the LED. Use these two functions to do so: 
+
+map(value, fromLow, fromHigh, toLow, toHigh)
+analogWrite(pin, mappedvalue). 
+
+### Step 2: Connect the oscilloscope to the LED pin, and observe what happens as the oscilloscope reads the signals of the circuit. 
+ 
  
 ![image](https://github.com/user-attachments/assets/3d73901b-c435-4b53-9a4b-dbb1d7f0716c)
 
