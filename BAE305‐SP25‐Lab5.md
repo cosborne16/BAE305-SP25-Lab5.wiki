@@ -45,7 +45,11 @@
 
 ## Part 1- Blinking an LED 
 
-### Step 1: Assemble your RedBoard and breadboard onto the sparkfun base. Connect the RedBoard to the computer and start the Arduino IDE on the computer. Select the board Arduino UNO (Tools>Board>Arduino Uno) and the correct COM port (Tools>Port>COM?). Open the blink program (File>Examples>Basics>Blink) and download it to the Arduino. 
+### Step 1: Open this website that allows you to download and/or access the software Arduino IDE, https://www.arduino.cc/en/software , connecting your computer to Arduino IDE, selecting Arduino UNO by selecting (Tools>Board>Arduino Uno) and the correct COM port (Tools>Port>COM?)
+
+### Step 2: Use the circuit given from this website (https://docs.arduino.cc/built-in-examples/basics/Blink/) which gives you the code, schematic, and steps to follow. You can access the file to the program to download it to the Arduino by selecting File-> Examples -> Basics -> Blink. 
+
+This program focuses on the LED . The major sections are setting the LED as the output, then creating a loop 
 
 What does this program do? What are the major sections of the computer program and what does each section do? 
 
