@@ -6,7 +6,9 @@
 
 **Submitted 3/05/2025** 
 
-# Introduction/Summary- Emily
+# Introduction/Summary
+
+In this lab, we will explore the basics of microcontrollers using the Arduino coding platform, specifically the RedBoard from the SparkFun inventor’s kit and the Arduino IDE software. The goal of this lab is to understand how microcontrollers work by interacting with components like LEDs and sensors. We start by making an LED blink, then progress to controlling the LED brightness using different inputs such as a potentiometer and a photoresistor. We also gain experience with key concepts like Pulse Width Modulation (PWM), analog-to-digital signal conversion, and how to read sensor data. By the end of the lab, we should have a deeper understanding of microcontroller programming and how to build simple electronic circuits.
 
 
 
@@ -164,5 +166,6 @@ The LED does not immediately turn on after blocking and removing the object you 
 
 Our observation was that the waves/slope in the oscilloscope would show an increasing digital signal and get to the top, with the LED at its brightest state, then go back to 0 and reset each time you turn this nob.
 
-# Conclusion- Emily
+# Conclusion
 
+In conclusion, this lab provided a hands-on introduction to working with microcontrollers using Arduino. We learned how to program the RedBoard to control basic components like LEDs and how to interact with sensors such as potentiometers and photoresistors. We also experimented with different inputs and techniques like Pulse Width Modulation (PWM). This allowed us to gain a deeper understanding of how microcontrollers process data and control outputs. The lab also helped us understand the importance of both digital and analog signals in electronic systems. Overall, this lab was an important experience in learning how to build and control simple electronic circuits while gaining knowledge of programming microcontrollers.
