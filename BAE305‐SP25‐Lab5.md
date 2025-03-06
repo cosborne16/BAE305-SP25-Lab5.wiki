@@ -62,7 +62,7 @@ What does this program do? What are the major sections of the computer program a
 ![image](https://github.com/user-attachments/assets/7f7a547d-5627-4e3b-ba2e-26d6ed277bf9)
 
 
-> Schematic 1
+> Schematic 1: LED connected in series with 330 ohm resistor. 
 
 ## Part 2-Controlling an LED with a potentiometer
 
@@ -75,7 +75,7 @@ What does this program do? What are the major sections of the computer program a
 
 ![image](https://github.com/user-attachments/assets/97f4517a-a881-4126-9418-6df643b8c2e7)
 
-> Schematic 2
+> Schematic 2: Potentiometer connected to analog pin 0.
 
 
 
@@ -103,7 +103,7 @@ else{
 ![image](https://github.com/user-attachments/assets/6506feba-463e-4745-8df2-3db978075ad6)
 
 
-> Schematic 3
+> Schematic 3: Photoresistor connected in series with a 10 kohm resistor. The photoresistor is connected to 5V and 10 kohm resistor is connected to ground.
 
 ## Part 4-LED dimmer using PWM
 
