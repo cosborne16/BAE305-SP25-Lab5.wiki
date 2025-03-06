@@ -146,19 +146,143 @@ void loop() {
 ### 2. The results obtained for step 2 of this lab are shown in the table below. 
 
 
-> Code for Step 2
+> 
+```cpp
+/*
+  AnalogReadSerial
+
+  Reads an analog input on pin 0, prints the result to the Serial Monitor.
+  Graphical representation is available using Serial Plotter (Tools > Serial Plotter menu).
+  Attach the center pin of a potentiometer to pin A0, and the outside pins to +5V and ground.
+
+  This example code is in the public domain.
+
+  https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogReadSerial
+*/
+
+// the setup routine runs once when you press reset:
+void setup() {
+  // initialize digital pin LED_BUILTIN as an output.
+  pinMode(LED_BUILTIN, OUTPUT);
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+}
+
+// the loop routine runs over and over again forever:
+void loop() {
+                        
+  // read the input on analog pin 0:
+  int sensorValue = analogRead(A0);
+  // print out the value you read:
+  
+  int mappedvalue = map(sensorValue, 0, 1023, 0, 255);
+  
+  map(sensorValue, 0, 1023, 0, 255);
+  analogWrite(11, mappedvalue);
+  
+  Serial.println(sensorValue);
+  delay(1);  // delay in between reads for stability
+}
+
+```
+
 > Table 2;  
 
 
 ### 3. The results obtained for step 3 of this lab are shown in the table below. 
 
-> Code for Step 3
+> 
+```cpp
+/*
+  AnalogReadSerial
+
+  Reads an analog input on pin 0, prints the result to the Serial Monitor.
+  Graphical representation is available using Serial Plotter (Tools > Serial Plotter menu).
+  Attach the center pin of a potentiometer to pin A0, and the outside pins to +5V and ground.
+
+  This example code is in the public domain.
+
+  https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogReadSerial
+*/
+
+
+
+
+// the setup routine runs once when you press reset:
+void setup() {
+   // initialize digital pin LED_BUILTIN as an output.
+  pinMode(LED_BUILTIN, OUTPUT);
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+}
+
+// the loop routine runs over and over again forever:
+void loop() 
+ {
+  
+  // read the input on analog pin 0:
+  int sensorValue = analogRead(A0);
+  // print out the value you read:
+  Serial.println(sensorValue);
+  delay(1);  // delay in between reads for stability
+  delay(sensorValue);
+
+  if(sensorValue<875){digitalWrite(LED_BUILTIN, HIGH);
+//run if true
+}
+else{digitalWrite(LED_BUILTIN, LOW);
+//run if false
+}
+
+}
+
+```
+
 > Table 3;  
 
 ### 4. The results obtained for step 4 of this lab are shown below. 
 
 
-> Code for Step 4
+> 
+```cpp
+/*
+  AnalogReadSerial
+
+  Reads an analog input on pin 0, prints the result to the Serial Monitor.
+  Graphical representation is available using Serial Plotter (Tools > Serial Plotter menu).
+  Attach the center pin of a potentiometer to pin A0, and the outside pins to +5V and ground.
+
+  This example code is in the public domain.
+
+  https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogReadSerial
+*/
+
+// the setup routine runs once when you press reset:
+void setup() {
+  // initialize digital pin LED_BUILTIN as an output.
+  pinMode(LED_BUILTIN, OUTPUT);
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+}
+
+// the loop routine runs over and over again forever:
+void loop() {
+                        
+  // read the input on analog pin 0:
+  int sensorValue = analogRead(A0);
+  // print out the value you read:
+  
+  int mappedvalue = map(sensorValue, 0, 1023, 0, 255);
+  
+  map(sensorValue, 0, 1023, 0, 255);
+  analogWrite(11, mappedvalue);
+  
+  Serial.println(sensorValue);
+  delay(1);  // delay in between reads for stability
+}
+
+```
+
 > Table 4; 
 
 ![image](https://github.com/user-attachments/assets/c89fa5d6-fe9c-4bd3-b342-b1217c324d51)
