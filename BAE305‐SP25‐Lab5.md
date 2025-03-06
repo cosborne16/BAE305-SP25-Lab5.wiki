@@ -97,7 +97,9 @@ else{
 
 > Picture 5; Circuit 2 built with blinking attaching to O-scope
 
-# Results- Emily
+# Results
+
+The following results use many different codes. The codes are setup into 3 different sections: the declarations, setup, and loop. The declarations appear at the top of the sketch, and include constants and object installations. The setup follows the declarations and runs once when the Arduino is powered on or reset. It is mainly used to initialize components. The loop appears after the setup, and runs repeatedly. It contains the main logic that the Arduino follows continuously, such as reading sensor values and making decisions. 
 
 ### 1. The results obtained for step 1 of this lab are shown in the code below. 
 
@@ -140,7 +142,7 @@ void loop() {
 
 ```
 
-> Code 1: Code above is used to flash an LED which has been wired to our RedBoard with a delay already provided from an example code. 
+> Code 1: Code above is used to flash an LED which has been wired to our RedBoard with a delay already provided from an example code. This is our first introduction to the delay feature of a code, which pauses the program for a designated amount of time that is specified.
 
 
 ### 2. The results obtained for step 2 of this lab are shown in the code below. 
@@ -178,10 +180,10 @@ void loop() {
 ```
 
 
-> Code 2: 
+> Code 2: This code allowed us to use a potentiometer to read the blinking time values from the LED.
 
 
-### 3. The results obtained for step 3 of this lab are shown in the table below. 
+### 3. The results obtained for step 3 of this lab are shown in the code below. 
 
 > 
 ```cpp
@@ -230,7 +232,8 @@ else{digitalWrite(LED_BUILTIN, LOW);
 
 ```
 
-> Table 3;  
+> Code 3: This code was using a photoresistor to  allow our LED to act as a nightlight. When the value read on the analog from the photoresistor was less than 875, the potentiometer sensed the surrounding area was dark, and the LED turned on, acting as a nightlight.
+
 
 ### 4. The results obtained for step 4 of this lab are shown below. 
 
@@ -275,8 +278,7 @@ void loop() {
 
 ```
 
-> Table 4; 
-
+> Code 4: This code allowed us to view our results on the oscilloscope when using the potentiometer to affect the LED brightness.
 ![image](https://github.com/user-attachments/assets/c89fa5d6-fe9c-4bd3-b342-b1217c324d51)
 
 > Picture 6; Oscilloscope showing digital signal of light off and on
